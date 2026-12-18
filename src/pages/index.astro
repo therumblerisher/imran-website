@@ -52,48 +52,48 @@ const projects: ProjectStudio[] = [
   {
     name: 'Entropic Labs',
     description:
-      'My personal studio for full-stack web apps and Malaysian AI products.',
+      'I build full-stack web apps and AI products for Malaysia under this personal studio.',
     children: [
       {
         name: 'Kira',
         href: 'https://trykira.xyz',
         description:
-          'Multiplayer receipt splitter built on YTL ILMU and Cloudflare Workers. Snap a receipt, share a link, and let friends claim items. Verifies line-item math against the printed total in code and falls back to a larger model on mismatch.',
+          'Kira splits receipts for groups on YTL ILMU and Cloudflare Workers. Users photograph a receipt, share a link, and claim items. The code checks the sum of the line items against the printed total. If the totals do not match, Kira calls a larger model.',
       },
       {
         name: 'Tender OS',
         href: 'https://github.com/therumblerisher/tender-os',
         description:
-          'Open-source hybrid search and grounded Q&A over 6,899 Malaysian public tender notices. Built with FastAPI, PostgreSQL pgvector, and YTL ILMU embeddings with source citations and daily Ringgit spend caps.',
+          'Tender OS runs open-source hybrid search and grounded Q&A across 6,899 public tender notices in Malaysia. It uses FastAPI, PostgreSQL pgvector, and YTL ILMU embeddings. Answers include source citations. The system enforces daily spend caps in Ringgit.',
       },
       {
         name: 'DX Gaming Nation',
         href: 'https://dxgamingnation.app',
         description:
-          'Booking, QR check-in, session timers, and HitPay payments web app in daily paid use at a gaming venue in Kuala Lumpur.',
+          'A gaming venue in Kuala Lumpur uses this web app for paid daily operations. The app handles booking, QR check-in, session timers, and HitPay payments.',
       },
       {
         name: 'TaxFind',
         description:
-          'AI tax-relief finder for YA2025 that mapped Malaysian bank-statement PDFs into 15 LHDN categories. Backend retired.',
+          'TaxFind used AI to map PDF bank statements from Malaysia into 15 LHDN categories for YA2025 tax relief. I retired the backend.',
       },
     ],
   },
   {
     name: 'TZ APAC',
     description:
-      'Over five years running founder programs, grants, and Fortify Labs, our startup studio, alongside product work at Keystone Lab.',
+      'I ran founder programs, grants, and Fortify Labs, our startup studio, for over five years. I also worked on products at Keystone Lab.',
     children: [
       {
         name: 'Panora',
         description:
-          'On-device iOS AI meeting notebook from Keystone Lab. Contributed product design and code across long-meeting note generation, iPhone memory limits, and UI.',
+          'Keystone Lab built Panora as an on-device iOS app for AI meeting notes. I contributed product design and code for long-meeting notes, iPhone memory limits, and the UI.',
       },
       {
         name: 'Sogni',
         href: 'https://www.sogni.ai',
         description:
-          'Decentralized GPU compute network for creative AI and my favorite Fortify Labs portfolio company. Backed their seed round and supported the team through their Kraken listing.',
+          'Sogni runs a decentralized network of GPU compute for creative AI. It was a portfolio company in Fortify Labs. I backed the seed round and supported the team through the Kraken listing.',
       },
     ],
   },
@@ -109,23 +109,23 @@ const researchItems: ResearchItem[] = [
   {
     name: 'GW-JEPA',
     description:
-      'Force-aware multimodal Global Workspace JEPA pairing vision, proprioception, force, and IMU sensing across 5,000+ simulated rollouts. On 90 unseen fragile-object pushes in ManiSkill3, the force world model and compliant safety envelope hit 62.2% success with 0/90 crushes versus 13.3% success and 70% crushes for a force-blind baseline. Ablations isolate crush prevention to the safety envelope and +12.2 to +27.8 percentage points of success to the world model. On Unitree G1 rollouts in mjlab, force sensing caught +14 kg torso loads in 1 to 2 steps and reached 68% to 73% survival versus 48% unaided. Speed-only braking did not generalize to slippery ice pushes, so current RTX 5070 runs test variable joint stiffness and damping.',
+      'GW-JEPA pairs vision, proprioception, force, and IMU sensors in a Global Workspace JEPA across over 5,000 simulated rollouts. In ManiSkill3, the force world model and compliant safety envelope ran 90 unseen pushes on fragile objects. They reached 62.2% success and 0 of 90 crushes. A force-blind baseline reached 13.3% success and 70% crushes. Ablations assign crush prevention to the safety envelope and +12.2 to +27.8 percentage points of success to the world model. On Unitree G1 rollouts in mjlab, force sensors caught sudden torso loads of +14 kg in 1 to 2 steps. Force sensing raised survival from 48% unaided to between 68% and 73%. Speed-only braking did not generalize to slippery ice pushes. Current runs on a local RTX 5070 test variable joint stiffness and damping.',
   },
   {
     name: 'Looped-Transformer Inference',
     description:
-      'Lossless 2D speculative decoding and training-free recurrent loop stabilization benchmarks on Inkling-2-Mini, a 26.4B looped MoE model. Across 9 configurations, 2D speculative decoding matched greedy outputs 180/180 times with a 1.65x to 2.04x decode speedup, reaching 149.2 tokens per second on an A100. On a 200-problem, four-domain shootout, Inkling-2-Mini hit 76.0% macro accuracy with 25.6% fewer tokens. Damped residual and RMS loop stabilization recovered +88.0 percentage points on GSM8k Deep at M=4.',
+      'I benchmarked 2D speculative decoding and recurrent loop stabilization on Inkling-2-Mini, a looped MoE model with 26.4B parameters. Across 9 setups, 2D speculative decoding matched greedy outputs in 180 of 180 runs with zero loss. Decoding ran 1.65x to 2.04x faster and reached 149.2 tokens per second on an A100. On a four-domain test of 200 problems, Inkling-2-Mini reached 76.0% macro accuracy with 25.6% fewer tokens. Damped residual and RMS loop stabilization recovered +88.0 percentage points on GSM8k Deep at M=4 without training.',
   },
   {
     name: 'malay-tool-bench',
     href: 'https://github.com/therumblerisher/malay-tool-bench',
     description:
-      'Open-source deterministic benchmark testing Bahasa Melayu, Malaysian English, and Manglish agent function calling, confirmation guardrails, and abstention across 90 Malaysian banking, GovTech, and SME tasks. Evaluated five YTL ILMU models across 1,350 live calls, where top models reached a 96.7% median pass rate with zero safety violations. Includes an OpenAI-compatible runner for local vLLM and frontier models.',
+      'This open-source deterministic benchmark tests Bahasa Melayu, Malaysian English, and Manglish across 90 tasks in Malaysian banking, GovTech, and SMEs. The tasks check agent function calls, confirmation guardrails, and abstention. I evaluated five YTL ILMU models across 1,350 live calls. The top models reached a 96.7% median pass rate with zero safety violations. An OpenAI-compatible runner supports local vLLM servers and frontier models.',
   },
   {
     name: 'SealKV Lab',
     description:
-      'Clean-room reference implementation and deterministic synthetic ablation suite for SealKV, arXiv:2612.02036v1, testing calibration-free 2-bit to 4-bit KV-cache compression with Randomized Hadamard Transforms and trellis coding. At 64K context, compression matched the paper at 3.58x to 6.44x versus BF16, with high NIAH value cosine on synthetic GQA ablations.',
+      'SealKV Lab is a clean-room reference implementation and deterministic ablation suite for SealKV, arXiv:2612.02036v1. It tests KV-cache compression at 2 to 4 bits without calibration through Randomized Hadamard Transforms and trellis coding. At 64K context, compression matched the paper at 3.58x to 6.44x versus BF16. Synthetic GQA ablations reached high NIAH cosine on values.',
   },
 ];
 
@@ -204,112 +204,150 @@ const exploringItems: ExploringItem[] = [
 
   {writing.length > 0 && (
     <section class="section" id="writing" aria-labelledby="writing-title">
-      <div class="section-header">
-        <h2 class="section-title" id="writing-title">Writing</h2>
-        <a class="section-link" href="/writing/">Full archive</a>
-      </div>
+      <details class="section-details" open>
+        <summary class="section-header section-summary">
+          <h2 class="section-title" id="writing-title">
+            Writing
+            <span class="section-toggle" aria-hidden="true"></span>
+          </h2>
+          <span class="section-description">Essays and technical notes.</span>
+        </summary>
 
-      <ol class="writing-list">
-        {writing.map((entry) => (
-          <li class="writing-item">
-            <a class="writing-link" href={`/writing/${entry.slug}/`}>
-              {entry.data.title}
-            </a>
-            <span class="writing-meta">{formatDate(entry.data.date)}</span>
-          </li>
-        ))}
-      </ol>
+        <div class="section-body">
+          <ol class="writing-list">
+            {writing.map((entry) => (
+              <li class="writing-item">
+                <a class="writing-link" href={`/writing/${entry.slug}/`}>
+                  {entry.data.title}
+                </a>
+                <span class="writing-meta">{formatDate(entry.data.date)}</span>
+              </li>
+            ))}
+          </ol>
+          <p class="section-archive">
+            <a class="section-link" href="/writing/">Full archive</a>
+          </p>
+        </div>
+      </details>
     </section>
   )}
 
   <section class="section" id="projects" aria-labelledby="projects-title">
-    <div class="section-header">
-      <h2 class="section-title" id="projects-title">Projects</h2>
-      <p class="section-description">Shipped products and studio work.</p>
-    </div>
+    <details class="section-details" open>
+      <summary class="section-header section-summary">
+        <h2 class="section-title" id="projects-title">
+          Projects
+          <span class="section-toggle" aria-hidden="true"></span>
+        </h2>
+        <span class="section-description">Shipped products and studio work.</span>
+      </summary>
 
-    <ul class="project-list">
-      {projects.map((studio) => (
-        <li class="project-studio">
-          <div class="project-entry">
-            {studio.href ? (
-              <a class="project-name" href={studio.href} target="_blank" rel="noreferrer">{studio.name}</a>
-            ) : (
-              <span class="project-name">{studio.name}</span>
-            )}
-            <p class="project-copy">{studio.description}</p>
-          </div>
-          <ul class="project-children">
-            {studio.children.map((child) => (
-              <li class="project-entry">
-                {child.href ? (
-                  <a class="project-name" href={child.href} target="_blank" rel="noreferrer">{child.name}</a>
+      <div class="section-body">
+        <ul class="project-list">
+          {projects.map((studio) => (
+            <li class="project-studio">
+              <div class="project-entry">
+                {studio.href ? (
+                  <a class="project-name" href={studio.href} target="_blank" rel="noreferrer">{studio.name}</a>
                 ) : (
-                  <span class="project-name">{child.name}</span>
+                  <span class="project-name">{studio.name}</span>
                 )}
-                <p class="project-copy">{child.description}</p>
-              </li>
-            ))}
-          </ul>
-        </li>
-      ))}
-    </ul>
+                <p class="project-copy">{studio.description}</p>
+              </div>
+              <ul class="project-children">
+                {studio.children.map((child) => (
+                  <li class="project-entry">
+                    {child.href ? (
+                      <a class="project-name" href={child.href} target="_blank" rel="noreferrer">{child.name}</a>
+                    ) : (
+                      <span class="project-name">{child.name}</span>
+                    )}
+                    <p class="project-copy">{child.description}</p>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
   </section>
 
   <section class="section" id="research" aria-labelledby="research-title">
-    <div class="section-header">
-      <h2 class="section-title" id="research-title">Research</h2>
-      <p class="section-description">Applied experiments in world models, local inference, and benchmarks.</p>
-    </div>
+    <details class="section-details" open>
+      <summary class="section-header section-summary">
+        <h2 class="section-title" id="research-title">
+          Research
+          <span class="section-toggle" aria-hidden="true"></span>
+        </h2>
+        <span class="section-description">Applied experiments in world models, local inference, and benchmarks.</span>
+      </summary>
 
-    <ul class="thinking-list research-list">
-      {researchItems.map((item) => (
-        <li class="project-entry">
-          {item.href ? (
-            <a class="project-name" href={item.href} target="_blank" rel="noreferrer">{item.name}</a>
-          ) : (
-            <span class="project-name">{item.name}</span>
-          )}
-          <p class="project-copy">{item.description}</p>
-        </li>
-      ))}
-    </ul>
+      <div class="section-body">
+        <ul class="thinking-list research-list">
+          {researchItems.map((item) => (
+            <li class="project-entry">
+              {item.href ? (
+                <a class="project-name" href={item.href} target="_blank" rel="noreferrer">{item.name}</a>
+              ) : (
+                <span class="project-name">{item.name}</span>
+              )}
+              <p class="project-copy">{item.description}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
   </section>
 
   <section class="section" id="using" aria-labelledby="using-title">
-    <div class="section-header">
-      <h2 class="section-title" id="using-title">Currently using</h2>
-      <p class="section-description">Daily tools and workflow.</p>
-    </div>
+    <details class="section-details" open>
+      <summary class="section-header section-summary">
+        <h2 class="section-title" id="using-title">
+          Currently using
+          <span class="section-toggle" aria-hidden="true"></span>
+        </h2>
+        <span class="section-description">Daily tools and workflow.</span>
+      </summary>
 
-    <ul class="thinking-list">
-      {usingItems.map((item) => (
-        <li class="thinking-item">
-          {item.href ? (
-            <a class="item-label" href={item.href} target="_blank" rel="noreferrer">{item.name}</a>
-          ) : (
-            <span class="item-label">{item.name}</span>
-          )}
-          <span class="item-copy">{item.description}</span>
-        </li>
-      ))}
-    </ul>
+      <div class="section-body">
+        <ul class="thinking-list">
+          {usingItems.map((item) => (
+            <li class="thinking-item">
+              {item.href ? (
+                <a class="item-label" href={item.href} target="_blank" rel="noreferrer">{item.name}</a>
+              ) : (
+                <span class="item-label">{item.name}</span>
+              )}
+              <span class="item-copy">{item.description}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
   </section>
 
   <section class="section" id="exploring" aria-labelledby="exploring-title">
-    <div class="section-header">
-      <h2 class="section-title" id="exploring-title">Currently exploring</h2>
-      <p class="section-description">Active experiments and topics in view.</p>
-    </div>
+    <details class="section-details" open>
+      <summary class="section-header section-summary">
+        <h2 class="section-title" id="exploring-title">
+          Currently exploring
+          <span class="section-toggle" aria-hidden="true"></span>
+        </h2>
+        <span class="section-description">Active experiments and topics in view.</span>
+      </summary>
 
-    <ul class="thinking-list">
-      {exploringItems.map((item) => (
-        <li class="thinking-item">
-          <span class="item-label">{item.label}</span>
-          <span class="item-copy">{item.text}</span>
-        </li>
-      ))}
-    </ul>
+      <div class="section-body">
+        <ul class="thinking-list">
+          {exploringItems.map((item) => (
+            <li class="thinking-item">
+              <span class="item-label">{item.label}</span>
+              <span class="item-copy">{item.text}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
   </section>
 
   <section class="section" id="elsewhere" aria-labelledby="elsewhere-title">
