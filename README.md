@@ -18,7 +18,7 @@ The goal is a quiet editorial homepage with lightweight writing workflows:
 ## Canonical profile info
 
 - Name: `Imran Haqeem`
-- Tagline: `Product engineer in Kuala Lumpur building full-stack web apps and Malaysian AI tools.`
+- Tagline: `Product engineer in Kuala Lumpur building web apps and Malaysian AI tools, researching local models and JEPA world models.`
 - Email: `imranhq957@gmail.com`
 - Domain: `imranhaqeem.xyz`
 

@@ -28,6 +28,7 @@ Use this structure as the baseline:
 - intro
 - writing (shown once essays are published)
 - projects
+- research
 - currently using
 - currently exploring
 - elsewhere
@@ -38,7 +39,7 @@ Use this structure as the baseline:
 Use these real details:
 
 - Name: `Imran Haqeem`
-- Tagline: `Product engineer in Kuala Lumpur building full-stack web apps and Malaysian AI tools.`
+- Tagline: `Product engineer in Kuala Lumpur building web apps and Malaysian AI tools, researching local models and JEPA world models.`
 - GitHub handle: `therumblerisher`
 - GitHub URL: `https://github.com/therumblerisher`
 - LinkedIn URL: `https://linkedin.com/in/imranrazli`

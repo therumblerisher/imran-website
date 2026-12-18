@@ -21,7 +21,7 @@ If you are an agent working in this repo:
 | P1 | Astro scaffold + first-pass homepage | done | Astro project boots locally, custom domain preserved, homepage exists in Astro |
 | P2 | Writing collection + routes | done | Markdown essays render on `/writing` and `/writing/[slug]` |
 | P3 | Pixel-close homepage refinement | pending | Homepage spacing/type/layout feels much closer to `design/reference/reference-homepage.jpg` |
-| P4 | Real content pass | in progress | Homepage bio, links, footer, and projects refreshed for job hunt. Projects list covers Entropic Labs (Kira, Tender OS, DX Gaming Nation, TaxFind) and TZ APAC (Panora, Sogni), plus Currently using and Currently exploring. Old economics drafts removed; Stage 2 technical writing pending. |
+| P4 | Real content pass | in progress | Homepage bio, links, footer, projects, and research refreshed. Projects list covers Entropic Labs (Kira, Tender OS, DX Gaming Nation, TaxFind) and TZ APAC (Panora, Sogni); Research covers GW-JEPA, Looped-Transformer Inference (Inkling-2-Mini), malay-tool-bench, and SealKV Lab; Currently using and Currently exploring reflect the Dec 2026 stack. Old economics drafts removed; Stage 2 technical writing pending. |
 | P5 | GitHub Pages deploy via Actions | done | Pages builds from GitHub Actions with `CNAME` preserved |
 | P6 | Optional publishing polish | pending | RSS, sitemap, stronger OG/share image, final 404 polish |
 
@@ -46,7 +46,10 @@ If you are an agent working in this repo:
 - `Inkling 2 Mini on a 12 GB GPU`: Strata vs llama.cpp measurements, context limits, and MCP web search
 - `DX Gaming Nation`: booking, QR check-in, and HitPay webhook architecture for a daily-use KL venue
 - `Panora on-device iOS lessons`: long-meeting context limits and peak memory reduction without confidential details
-- `Daily setup`: Omarchy, Herdr, Rex, Claude Code, and the local markdown wiki
+- `Daily setup`: Omarchy, Google Antigravity, OpenBot, Rex, and the local markdown wiki
+- `Force-aware GW-JEPA`: fragile-object manipulation and Unitree G1 humanoid stability notes
+- `malay-tool-bench`: evaluating Bahasa Melayu, Malaysian English, and Manglish tool calling and guardrails
+- `SealKV Lab`: clean-room 2-bit to 4-bit KV-cache compression ablations
 
 ## Definition of done for any agent task
 

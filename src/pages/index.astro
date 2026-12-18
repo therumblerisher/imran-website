@@ -99,6 +99,36 @@ const projects: ProjectStudio[] = [
   },
 ];
 
+type ResearchItem = {
+  name: string;
+  href?: string;
+  description: string;
+};
+
+const researchItems: ResearchItem[] = [
+  {
+    name: 'GW-JEPA',
+    description:
+      'Force-aware multimodal Global Workspace JEPA pairing vision, proprioception, force, and IMU sensing across 5,000+ simulated rollouts. On 90 unseen fragile-object pushes in ManiSkill3, the force world model and compliant safety envelope hit 62.2% success with 0/90 crushes versus 13.3% success and 70% crushes for a force-blind baseline. Ablations isolate crush prevention to the safety envelope and +12.2 to +27.8 percentage points of success to the world model. On Unitree G1 rollouts in mjlab, force sensing caught +14 kg torso loads in 1 to 2 steps and reached 68% to 73% survival versus 48% unaided. Speed-only braking did not generalize to slippery ice pushes, so current RTX 5070 runs test variable joint stiffness and damping.',
+  },
+  {
+    name: 'Looped-Transformer Inference',
+    description:
+      'Lossless 2D speculative decoding and training-free recurrent loop stabilization benchmarks on Inkling-2-Mini, a 26.4B looped MoE model. Across 9 configurations, 2D speculative decoding matched greedy outputs 180/180 times with a 1.65x to 2.04x decode speedup, reaching 149.2 tokens per second on an A100. On a 200-problem, four-domain shootout, Inkling-2-Mini hit 76.0% macro accuracy with 25.6% fewer tokens. Damped residual and RMS loop stabilization recovered +88.0 percentage points on GSM8k Deep at M=4.',
+  },
+  {
+    name: 'malay-tool-bench',
+    href: 'https://github.com/therumblerisher/malay-tool-bench',
+    description:
+      'Open-source deterministic benchmark testing Bahasa Melayu, Malaysian English, and Manglish agent function calling, confirmation guardrails, and abstention across 90 Malaysian banking, GovTech, and SME tasks. Evaluated five YTL ILMU models across 1,350 live calls, where top models reached a 96.7% median pass rate with zero safety violations. Includes an OpenAI-compatible runner for local vLLM and frontier models.',
+  },
+  {
+    name: 'SealKV Lab',
+    description:
+      'Clean-room reference implementation and deterministic synthetic ablation suite for SealKV, arXiv:2612.02036v1, testing calibration-free 2-bit to 4-bit KV-cache compression with Randomized Hadamard Transforms and trellis coding. At 64K context, compression matched the paper at 3.58x to 6.44x versus BF16, with high NIAH value cosine on synthetic GQA ablations.',
+  },
+];
+
 type UsingItem = {
   name: string;
   href?: string;
@@ -112,16 +142,16 @@ const usingItems: UsingItem[] = [
     description: 'Arch Linux desktop environment on my main workstation.',
   },
   {
-    name: 'Herdr',
-    description: 'Desktop workspace for running parallel coding agents across separate project spaces.',
+    name: 'Google Antigravity',
+    description: 'Primary coding agent environment for daily engineering with isolated git worktrees and cross-model review.',
+  },
+  {
+    name: 'OpenBot',
+    description: 'Local multi-agent workspace coordinating specialized threads for builds, research, design, and machine ops.',
   },
   {
     name: 'Rex',
     description: 'Terminal multiplexer for managing live sessions, panes, and connected tools.',
-  },
-  {
-    name: 'Claude Code',
-    description: 'Daily coding agent workflow with isolated git worktrees and cross-model review.',
   },
   {
     name: 'Personal wiki',
@@ -136,16 +166,16 @@ type ExploringItem = {
 
 const exploringItems: ExploringItem[] = [
   {
-    label: 'Local AI',
-    text: 'Running Inkling 2 Mini locally on an RTX 5070 12 GB with Strata and llama.cpp, testing decode speed, context limits, and MCP web search.',
+    label: 'World models',
+    text: 'Testing variable joint stiffness and damping for force-aware JEPA humanoid control on a local RTX 5070.',
   },
   {
-    label: 'Model routing',
-    text: 'Verifying LLM outputs in code so fast, cheap models stay reliable on Malaysian documents and escalate only on mismatch.',
+    label: 'Local inference',
+    text: 'Benchmarking speculative decoding, loop stabilization, and 2-bit to 4-bit KV-cache compression for running larger models on consumer GPUs.',
   },
   {
-    label: 'Agent workflows',
-    text: 'What small teams can delegate to coding agents with automated tests and visual checks instead of guesswork.',
+    label: 'Agent verification',
+    text: 'Building deterministic checks, live previews, and fresh-context cross-model reviews so coding agents prove changes work before handoff.',
   },
 ];
 ---
@@ -153,9 +183,9 @@ const exploringItems: ExploringItem[] = [
 <BaseLayout>
   <header class="home-header" id="top">
     <h1 class="site-title">Imran Haqeem</h1>
-    <p class="lede">Product engineer in Kuala Lumpur building full-stack web apps and Malaysian AI tools.</p>
+    <p class="lede">Product engineer in Kuala Lumpur building web apps and Malaysian AI tools, researching local models and JEPA world models.</p>
     <p class="intro">
-      I build web apps and AI software under Entropic Labs, my personal studio. At TZ APAC, I have spent over five years running founder programs and Fortify Labs, and contributed product design and code to Panora, an on-device iOS AI meeting app.
+      I build web apps and AI software under Entropic Labs, my personal studio, alongside hands-on research in local models, KV-cache compression, and force-aware world models. Previously at TZ APAC, I spent over five years running founder programs and Fortify Labs, and contributed product design and code to Panora, an on-device iOS AI meeting app.
     </p>
 
     <nav class="section-nav" aria-label="Section navigation">
@@ -164,6 +194,7 @@ const exploringItems: ExploringItem[] = [
           <li><a href="#writing">Writing</a></li>
         )}
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#using">Using</a></li>
         <li><a href="#exploring">Exploring</a></li>
         <li><a href="#elsewhere">Elsewhere</a></li>
@@ -220,6 +251,26 @@ const exploringItems: ExploringItem[] = [
               </li>
             ))}
           </ul>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="section-header">
+      <h2 class="section-title" id="research-title">Research</h2>
+      <p class="section-description">Applied experiments in world models, local inference, and benchmarks.</p>
+    </div>
+
+    <ul class="thinking-list research-list">
+      {researchItems.map((item) => (
+        <li class="project-entry">
+          {item.href ? (
+            <a class="project-name" href={item.href} target="_blank" rel="noreferrer">{item.name}</a>
+          ) : (
+            <span class="project-name">{item.name}</span>
+          )}
+          <p class="project-copy">{item.description}</p>
         </li>
       ))}
     </ul>
