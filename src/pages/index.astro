@@ -52,48 +52,48 @@ const projects: ProjectStudio[] = [
   {
     name: 'Entropic Labs',
     description:
-      'I build full-stack web apps and AI products for Malaysia under this personal studio.',
+      'My personal studio for Malaysian web apps and AI products.',
     children: [
       {
         name: 'Kira',
         href: 'https://trykira.xyz',
         description:
-          'Kira splits receipts for groups on YTL ILMU and Cloudflare Workers. Users photograph a receipt, share a link, and claim items. The code checks the sum of the line items against the printed total. If the totals do not match, Kira calls a larger model.',
+          'A group receipt splitter on YTL ILMU and Cloudflare Workers. Users photograph a receipt, share a link, and claim items. The code checks the line-item sum against the printed total. If totals disagree, Kira calls a larger model.',
       },
       {
         name: 'Tender OS',
         href: 'https://github.com/therumblerisher/tender-os',
         description:
-          'Tender OS runs open-source hybrid search and grounded Q&A across 6,899 public tender notices in Malaysia. It uses FastAPI, PostgreSQL pgvector, and YTL ILMU embeddings. Answers include source citations. The system enforces daily spend caps in Ringgit.',
+          'Open-source hybrid search and grounded Q&A across 6,899 Malaysian public tender notices. It runs on FastAPI, PostgreSQL pgvector, and YTL ILMU embeddings. Answers include source citations, and the system enforces daily spend caps in Ringgit.',
       },
       {
         name: 'DX Gaming Nation',
         href: 'https://dxgamingnation.app',
         description:
-          'A gaming venue in Kuala Lumpur uses this web app for paid daily operations. The app handles booking, QR check-in, session timers, and HitPay payments.',
+          'A web app in paid daily use at a Kuala Lumpur gaming venue. It handles booking, QR check-in, session timers, and HitPay payments.',
       },
       {
         name: 'TaxFind',
         description:
-          'TaxFind used AI to map PDF bank statements from Malaysia into 15 LHDN categories for YA2025 tax relief. I retired the backend.',
+          'An AI tool that mapped Malaysian PDF bank statements into 15 LHDN categories for YA2025 tax relief. I retired the backend.',
       },
     ],
   },
   {
     name: 'TZ APAC',
     description:
-      'I ran founder programs, grants, and Fortify Labs, our startup studio, for over five years. I also worked on products at Keystone Lab.',
+      'For over five years I ran founder programs, grants, and our startup studio, Fortify Labs. I also worked on products at Keystone Lab.',
     children: [
       {
         name: 'Panora',
         description:
-          'Keystone Lab built Panora as an on-device iOS app for AI meeting notes. I contributed product design and code for long-meeting notes, iPhone memory limits, and the UI.',
+          'An on-device iOS app for AI meeting notes built at Keystone Lab. I contributed product design and code for long-meeting notes, iPhone memory limits, and the UI.',
       },
       {
         name: 'Sogni',
         href: 'https://www.sogni.ai',
         description:
-          'Sogni runs a decentralized network of GPU compute for creative AI. It was a portfolio company in Fortify Labs. I backed the seed round and supported the team through the Kraken listing.',
+          'A decentralized GPU compute network for creative AI and a Fortify Labs portfolio company. I backed the seed round and supported the team through the Kraken listing.',
       },
     ],
   },
@@ -109,23 +109,23 @@ const researchItems: ResearchItem[] = [
   {
     name: 'GW-JEPA',
     description:
-      'GW-JEPA pairs vision, proprioception, force, and IMU sensors in a Global Workspace JEPA across over 5,000 simulated rollouts. In ManiSkill3, the force world model and compliant safety envelope ran 90 unseen pushes on fragile objects. They reached 62.2% success and 0 of 90 crushes. A force-blind baseline reached 13.3% success and 70% crushes. Ablations assign crush prevention to the safety envelope and +12.2 to +27.8 percentage points of success to the world model. On Unitree G1 rollouts in mjlab, force sensors caught sudden torso loads of +14 kg in 1 to 2 steps. Force sensing raised survival from 48% unaided to between 68% and 73%. Speed-only braking did not generalize to slippery ice pushes. Current runs on a local RTX 5070 test variable joint stiffness and damping.',
+      'A Global Workspace JEPA pairing vision, proprioception, force, and IMU sensors across over 5,000 simulated rollouts. In ManiSkill3, the force world model and compliant safety envelope ran 90 unseen pushes on fragile objects and reached 62.2% success (0/90 crushes), versus 13.3% (70% crushes) for a force-blind baseline. Ablations credit the safety envelope with crush prevention and the world model with +12.2 to +27.8 percentage points of success. On Unitree G1 rollouts in mjlab, force sensors caught sudden +14 kg torso loads in 1 to 2 steps and raised survival from 48% unaided to between 68% and 73%. Speed-only braking did not generalize to slippery ice pushes. Current runs on a local RTX 5070 test variable joint stiffness and damping.',
   },
   {
     name: 'Looped-Transformer Inference',
     description:
-      'I benchmarked 2D speculative decoding and recurrent loop stabilization on Inkling-2-Mini, a looped MoE model with 26.4B parameters. Across 9 setups, 2D speculative decoding matched greedy outputs in 180 of 180 runs with zero loss. Decoding ran 1.65x to 2.04x faster and reached 149.2 tokens per second on an A100. On a four-domain test of 200 problems, Inkling-2-Mini reached 76.0% macro accuracy with 25.6% fewer tokens. Damped residual and RMS loop stabilization recovered +88.0 percentage points on GSM8k Deep at M=4 without training.',
+      'Inference benchmarks on Inkling-2-Mini, a 26.4B-parameter looped MoE model. Across 9 setups, 2D speculative decoding ran 1.65x to 2.04x faster and reached 149.2 tokens per second on an A100. It matched greedy outputs on every run (180/180, zero loss). On a four-domain test of 200 problems, Inkling-2-Mini reached 76.0% macro accuracy with 25.6% fewer tokens. Damped residual and RMS recurrent loop stabilization recovered +88.0 percentage points on GSM8k Deep at M=4 without training.',
   },
   {
     name: 'malay-tool-bench',
     href: 'https://github.com/therumblerisher/malay-tool-bench',
     description:
-      'This open-source deterministic benchmark tests Bahasa Melayu, Malaysian English, and Manglish across 90 tasks in Malaysian banking, GovTech, and SMEs. The tasks check agent function calls, confirmation guardrails, and abstention. I evaluated five YTL ILMU models across 1,350 live calls. The top models reached a 96.7% median pass rate with zero safety violations. An OpenAI-compatible runner supports local vLLM servers and frontier models.',
+      'An open-source deterministic benchmark with 90 tasks in Malaysian banking, GovTech, and SMEs. It tests Bahasa Melayu, Malaysian English, and Manglish on agent function calls, confirmation guardrails, and abstention. Across 1,350 live calls on five YTL ILMU models, the top models reached a 96.7% median pass rate (0 safety violations). Its OpenAI-compatible runner works with local vLLM servers and frontier models.',
   },
   {
     name: 'SealKV Lab',
     description:
-      'SealKV Lab is a clean-room reference implementation and deterministic ablation suite for SealKV, arXiv:2612.02036v1. It tests KV-cache compression at 2 to 4 bits without calibration through Randomized Hadamard Transforms and trellis coding. At 64K context, compression matched the paper at 3.58x to 6.44x versus BF16. Synthetic GQA ablations reached high NIAH cosine on values.',
+      'A clean-room reference implementation and deterministic ablation suite for SealKV (arXiv:2612.02036v1). It tests calibration-free 2-bit to 4-bit KV-cache compression using Randomized Hadamard Transforms and trellis coding. At 64K context, compression matched the paper at 3.58x to 6.44x versus BF16, and synthetic GQA ablations reached high NIAH cosine on values.',
   },
 ];
 
@@ -143,15 +143,15 @@ const usingItems: UsingItem[] = [
   },
   {
     name: 'Google Antigravity',
-    description: 'Primary coding agent environment for daily engineering with isolated git worktrees and cross-model review.',
+    description: 'Primary coding agent environment with isolated git worktrees and cross-model review.',
   },
   {
     name: 'OpenBot',
-    description: 'Local multi-agent workspace coordinating specialized threads for builds, research, design, and machine ops.',
+    description: 'Local multi-agent workspace that runs separate threads for builds, research, design, and machine ops.',
   },
   {
     name: 'Rex',
-    description: 'Terminal multiplexer for managing live sessions, panes, and connected tools.',
+    description: 'Terminal multiplexer for live sessions, panes, and connected tools.',
   },
   {
     name: 'Personal wiki',
@@ -171,7 +171,7 @@ const exploringItems: ExploringItem[] = [
   },
   {
     label: 'Local inference',
-    text: 'Benchmarking speculative decoding, loop stabilization, and 2-bit to 4-bit KV-cache compression for running larger models on consumer GPUs.',
+    text: 'Benchmarking speculative decoding, loop stabilization, and 2-bit to 4-bit KV-cache compression to run larger models on consumer GPUs.',
   },
   {
     label: 'Agent verification',
@@ -185,7 +185,7 @@ const exploringItems: ExploringItem[] = [
     <h1 class="site-title">Imran Haqeem</h1>
     <p class="lede">Product engineer in Kuala Lumpur building full-stack web apps and Malaysian AI tools.</p>
     <p class="intro">
-      I build web apps and AI software under Entropic Labs, my personal studio. Previously at TZ APAC, I spent over five years running founder programs and Fortify Labs, and contributed product design and code to Panora, an on-device iOS AI meeting app. On the side, I also tinker with local models and hands-on AI experiments.
+      I build under Entropic Labs, my personal studio. Before that, I spent over five years at TZ APAC running founder programs and Fortify Labs, and contributed product design and code to Panora, an on-device iOS AI meeting app. On the side, I tinker with local models and AI experiments.
     </p>
 
     <nav class="section-nav" aria-label="Section navigation">
@@ -334,7 +334,7 @@ const exploringItems: ExploringItem[] = [
           Currently exploring
           <span class="section-toggle" aria-hidden="true"></span>
         </h2>
-        <span class="section-description">Active experiments and topics in view.</span>
+        <span class="section-description">Active runs and open questions.</span>
       </summary>
 
       <div class="section-body">
